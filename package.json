@@ -1,0 +1,13 @@
+{
+  "name": "wai-e2e-test",
+  "description": "E2E test project for new-wai",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "vitest": "^3.0.0"
+  }
+}

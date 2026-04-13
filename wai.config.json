@@ -1,0 +1,23 @@
+{
+  "projectName": "wai-e2e-test",
+  "description": "E2E test project for new-wai",
+  "providers": {
+    "git": "github",
+    "pm": "github-projects"
+  },
+  "stack": {
+    "language": "typescript",
+    "framework": "none",
+    "testRunner": "vitest"
+  },
+  "agents": {
+    "refiner": {
+      "enabled": true,
+      "model": "gemini-2.5-flash-lite"
+    },
+    "developer": {
+      "enabled": true,
+      "model": "gemini-2.5-flash-lite"
+    }
+  }
+}
